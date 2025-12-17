@@ -1,0 +1,12 @@
+name: vggt3d
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pillow
+  - opencv
+  - open3d
+  - pip
+
+

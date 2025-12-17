@@ -1,0 +1,7 @@
+numpy>=1.23
+Pillow>=10.0
+opencv-python>=4.8
+open3d>=0.17
+gradio>=4.0
+
+
